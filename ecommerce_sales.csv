@@ -1,0 +1,11 @@
+Order_ID,Date,Product,Category,Quantity,Price,City,Customer_Age,Rating
+1001,2024-01-05,Laptop,Electronics,2,50000,Chennai,25,4
+1002,2024-01-10,Mobile,Electronics,1,25000,Coimbatore,30,5
+1003,2024-02-15,Shoes,Fashion,3,2500,Erode,22,4
+1004,2024-02-20,Watch,Accessories,2,3000,Salem,35,3
+1005,2024-03-01,T-Shirt,Fashion,5,1000,Chennai,28,5
+1006,2024-03-12,Laptop,Electronics,1,50000,Madurai,32,4
+1007,2024-04-08,Mobile,Electronics,2,25000,Erode,24,5
+1008,2024-04-18,Shoes,Fashion,4,2500,Coimbatore,29,4
+1009,2024-05-06,Watch,Accessories,3,3000,Salem,31,4
+1010,2024-05-22,T-Shirt,Fashion,6,1000,Chennai,26,5
